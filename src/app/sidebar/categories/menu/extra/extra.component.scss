@@ -1,0 +1,44 @@
+hr{
+  border-top: 1px solid white;
+}
+
+.list-group{
+  padding: 0;
+  background-color: white;
+}
+
+.title{
+  margin-top: 25px;
+  display: flex;
+  align-items: center;
+  background-color: #8C4E2A;
+  box-shadow: 5px 5px 5px 0px rgba(0,0,0,0.35);
+  height: 50px;
+  border-radius: 5px 5px 0 0;
+}
+
+.list-group-item{
+  border-radius: 0 0 5px 5px;
+}
+.list-group-item-secondary{
+  background-color: #ecefef !important;
+}
+
+.btnRight{
+  .remove-btn {
+    background-image: url("../../../../../assets/icons/delete.svg");
+  }
+  .edit-btn {
+    background-image: url("../../../../../assets/icons/edit.svg");
+  }
+  .btn{
+    border: unset;
+    margin-left: 15px;
+    height: 30px;
+    width: 30px;
+    background-size: cover;
+  }
+  .btn:hover {
+    transform: scale(1.05);
+  }
+}

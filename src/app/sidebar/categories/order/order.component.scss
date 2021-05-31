@@ -1,0 +1,24 @@
+.addClientBtnSpace{
+  margin-bottom: 25px;
+}
+hr{
+  border-top: 1px solid white;
+}
+.form-group{
+  margin: 0;
+}
+.clientSpace{
+  padding: 25px;
+  border-radius: 5px 5px 5px 5px;
+  border: black 1px solid;
+  box-shadow: 5px 5px 5px 0px rgba(0,0,0,0.35);
+  transition: 500ms;
+  hr{
+    margin: 0;
+    border-top: 1px solid black;
+  }
+}
+
+.col-4:hover{
+  transform: scale(1.02);
+}

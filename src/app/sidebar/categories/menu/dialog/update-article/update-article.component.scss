@@ -1,0 +1,27 @@
+.container-fluid{
+  max-height: 700px;
+}
+.list-group-item{
+  padding: 5px;
+  margin: 2px;
+  border: 0;
+}
+
+p{
+  margin: 0;
+}
+.list-group-item-secondary{
+  background-color: #ecefef !important;
+}
+.btn{
+  height: 100%;
+}
+.remove-btn {
+  background-image: url("../../../../../../assets/icons/delete.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center right;
+}
+.remove-btn:hover {
+  transform: scale(1.05);
+}

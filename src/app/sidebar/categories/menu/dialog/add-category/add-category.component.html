@@ -1,0 +1,36 @@
+<h3>Ajouter une catégorie</h3>
+<hr>
+<form [formGroup]="addCategoryForm" (ngSubmit)="onAddCategory()" class="form">
+
+  <div class="form-group">
+    <label for="name">Nom de la catégorie</label>
+    <input type="text" class="form-control mt-n2" id="name" formControlName="name">
+  </div>
+
+  <div class="form-group">
+    <label for="description">Description (optionnel)</label>
+    <textarea class="form-control mt-n2" id="description" rows="2" formControlName="description">
+    </textarea>
+  </div>
+
+  <div class="form-group uploadImage">
+    <label for="image">Image (optionnel)</label>
+    <input id="image"
+           type="file"
+           class="form-control mt-n2"
+           accept="image/*"
+           (change)="detectFiles($event)"
+    >
+  </div>
+
+  <div class="form-group">
+    <mat-slide-toggle
+      color="accent"
+      formControlName="isActive">
+      Désactiver ou activer la categorie</mat-slide-toggle>
+  </div>
+  <p *ngIf="error" [innerText]="error" class="text-danger"></p>
+  <button class="btn btn-primary container-fluid"
+          [disabled]="addCategoryForm.invalid"
+          type="submit">Ajouter</button>
+</form>

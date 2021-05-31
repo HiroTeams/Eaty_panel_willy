@@ -1,0 +1,19 @@
+<h3>Editer un supplément</h3>
+<hr>
+<form [formGroup]="updateExtraForm" (ngSubmit)="onUpdateExtra()" class="form">
+
+  <div class="form-group">
+    <label for="name">Nom du supplément</label>
+    <input type="text" class="form-control mt-n2" id="name" formControlName="name">
+  </div>
+
+  <div class="form-group">
+    <label for="price">Prix</label>
+    <input type="number" class="form-control mt-n2" id="price" formControlName="price">
+  </div>
+
+  <p *ngIf="error" [innerText]="error" class="text-danger"></p>
+  <button class="btn btn-primary container-fluid"
+          [disabled]="updateExtraForm.invalid"
+          type="submit">Editer</button>
+</form>

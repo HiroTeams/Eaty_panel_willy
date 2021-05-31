@@ -1,0 +1,21 @@
+<div class="container-fluid text-white pb-5">
+  <h1 class="pt-4">Commandes</h1>
+  <hr>
+  <div class="d-flex justify-content-end addClientBtnSpace">
+    <div class="form-group d-flex justify-content-center">
+      <input type="number" id="tableNumber" [(ngModel)]="tableNumber" placeholder="Numéro de table">
+    </div>
+    <div class="btn btn-success" (click)="onAddTable()">+ Ajouter un client</div>
+  </div>
+
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-4 bg-white text-dark clientSpace" *ngFor="let order of orders">
+        <h4>Table - {{order.tableNumber}} -</h4>
+        <hr>
+        <p>Code client: {{order.orderCode}}</p>
+        <div class="btn btn-danger" (click)="onRemoveTable(order.id)">Supprimer</div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,33 @@
+<div class="container-fluid">
+  <hr>
+  <div class="d-flex justify-content-end addCategoryBtnSpace">
+    <div class="btn btn-success" (click)="onAddArticle()">+ Ajouter un article</div>
+  </div>
+  <div class="container-fluid text-white category" *ngFor="let category of articles">
+    <div class="container-fluid categoryHeader">
+      <h3><u>{{category.name}}</u></h3>
+    </div>
+    <ul class="list-group bg-light text-dark">
+      <li class="list-group-item"
+          *ngFor="let article of category.articles; let i = index"
+          [class.list-group-item-secondary]="i%2">
+        <div class="row container-fluid d-flex align-items-center">
+          <div class="col-6 d-flex align-items-center">
+            <p class="col-2 text-center d-flex mt-auto mb-auto">
+              {{article.price}}€
+            </p>
+            <p class="col-10 mt-auto mb-auto">
+              {{article.name}}
+            </p>
+          </div>
+          <div class="col-6 d-flex justify-content-end btnRight align-items-center">
+            <span class="dot" [ngClass]="article.isActive ? category.isActive ? 'green-dot' : 'red-dot' : 'red-dot'"></span>
+            <div class="btn edit-btn" (click)="onUpdateArticle(article, category.id)"></div>
+            <div class="btn remove-btn" (click)="onRemoveArticle(article.id)"></div>
+          </div>
+        </div>
+      </li>
+    </ul>
+
+  </div>
+</div>

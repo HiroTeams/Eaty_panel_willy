@@ -1,0 +1,15 @@
+<div class="container-fluid">
+  <div class="container">
+    <h1 class="text-white text-center">Choisi ton restaurant</h1>
+    <div class="col-4" *ngFor="let company of myCompanies">
+      <h3>{{company.name}}</h3>
+      <p>
+        <u>Site</u> <br>
+        {{company.websiteLink}}
+      </p>
+      <div class="btn btn-primary" (click)="onSelectCompany(company.id)">
+        Se rendre sur {{company.name}}
+      </div>
+    </div>
+  </div>
+</div>

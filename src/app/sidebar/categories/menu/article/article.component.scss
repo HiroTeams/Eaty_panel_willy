@@ -1,0 +1,71 @@
+hr{
+  border-top: 1px solid white;
+}
+.addClientBtnSpace{
+  margin-bottom: 25px;
+  margin-top: 25px;
+}
+.category{
+  margin-top: 25px;
+  margin-bottom: 25px;
+  padding: 0;
+}
+.categoryHeader{
+  display: flex;
+  align-items: center;
+  background-color: #8C4E2A;
+  box-shadow: 5px 5px 5px 0px rgba(0,0,0,0.35);
+  height: 50px;
+  border-radius: 5px 5px 0px 0px;
+
+}
+
+.list-group-item-secondary{
+  background-color: #ecefef !important;
+  border-radius: 0 0 5px 5px;
+}
+.list-group-item {
+  padding: 0 !important;
+  border-radius: 0 0 5px 5px;
+
+}
+
+.dot {
+  margin-top: auto;
+  margin-bottom: auto;
+  height: 10px;
+  width: 10px;
+
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.red-dot{
+  background-color: red;
+}
+.green-dot{
+  background-color: green;
+}
+
+.row{
+
+  min-height: 35px;
+  .btnRight{
+    .remove-btn {
+      background-image: url("../../../../../assets/icons/delete.svg");
+    }
+    .edit-btn {
+      background-image: url("../../../../../assets/icons/edit.svg");
+    }
+    .btn{
+      border: unset;
+      margin-left: 15px;
+      height: 30px;
+      width: 30px;
+      background-size: cover;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+    }
+  }
+}

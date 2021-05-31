@@ -1,0 +1,56 @@
+.container-fluid {
+  height: 100%;
+  background-image: linear-gradient(to top, rgba(19, 21, 25, 0.1), rgba(19, 21, 25, 0.3)), url("../../assets/background/login_background.png");
+  background-position: center;
+}
+
+.container {
+  padding-top: 150px;
+  .title{
+    .eaty_icon{
+      max-width: 125px;
+      position: static;
+      box-shadow: 0px 0px 50px 20px rgba(0,0,0,0.48);
+      background-color: rgba(0,0,0,0.35);
+      transition: 500ms;
+    }
+    .eaty_icon:hover{
+      transform: scale(1.1);
+    }
+  }
+  .login-form {
+    background-color: white;
+    max-width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 3%;
+    box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.5);
+    padding: 25px;
+    .form{
+      margin-right: auto;
+      margin-left: auto;
+
+      max-width: 350px;
+      .form-group{
+        label{
+          margin-bottom: -4px;
+        }
+      }
+      .form-control{
+        border-radius: 0;
+      }
+      .btn-primary{
+        width: 100%;
+        border-radius: 0;
+      }
+      .text-danger{
+        margin-bottom: 0;
+        margin-top: -10px;
+        font-size: 14px;
+      }
+    }
+  }
+}
+.footer{
+  font-size: 15px;
+}

@@ -1,0 +1,37 @@
+<div class="container-fluid">
+  <div class="container">
+    <div class="title text-center text-white pb-2">
+      <img src="assets/icons/EatyIcon.png" alt="Eaty icon" class="eaty_icon">
+      <h2>
+        Bienvenue sur le panel Eaty
+      </h2>
+    </div>
+    <div class="login-form text-dark">
+      <p class="mt-n2 text-center">Connecte toi pour continuer !</p>
+      <form [formGroup]="loginForm" (ngSubmit)="onLogin()" class="form">
+        <div class="form-group">
+          <label for="username">Nom d'utilisateur ou email</label>
+          <input type="text" class="form-control" id="username" formControlName="username">
+        </div>
+        <div class="form-group">
+          <label for="password">Mot de passe</label>
+          <input type="password" class="form-control" id="password" formControlName="password">
+        </div>
+
+        <div class="form-group">
+          <label for="isPermanent">
+            <input type="checkbox" id="isPermanent" formControlName="isPermanent">
+            Connexion permanente
+          </label>
+        </div>
+        <p class="text-danger" *ngIf="error" [textContent]="error"></p>
+        <button class="btn btn-primary"
+                [disabled]="loginForm.invalid"
+                type="submit">Connexion</button>
+      </form>
+    </div>
+    <p class="footer text-center text-light pt-2">
+      © COPYRIGHT 2021 EATY <br>
+      VERSION: BETA-0.0.1
+    </p>
+</div>

@@ -1,0 +1,54 @@
+mat-sidenav-content{
+  min-height: 100vh;
+  position:relative;
+}
+
+mat-sidenav{
+  background-color: #8C0404;
+  width: 20%;
+}
+app-navbar{
+  max-height: 5%;
+}
+.sideBarHeader{
+  height: 55px;
+}
+
+.container-fluid{
+  position: absolute;
+  overflow-y: auto;
+  max-height: 93%;
+  min-height: 93%;
+  background-color: #261914;
+}
+app-footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  max-height: 3%;
+  height: 100%;
+  background-color: #590202;
+}
+.navbar-dark .navbar-nav .show > .nav-link, .navbar-dark .navbar-nav .active > .nav-link, .navbar-dark .navbar-nav .nav-link.show, .navbar-dark .navbar-nav .nav-link.active {
+  font-size: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+  color: white !important;
+  transform: scale(1.1);
+}
+
+@media (max-width: 992px) {
+  mat-sidenav{
+    width: 80%;
+  }
+  .nav-link{
+    font-size: 13px;
+  }
+  .navbar-dark .navbar-nav .show > .nav-link, .navbar-dark .navbar-nav .active > .nav-link, .navbar-dark .navbar-nav .nav-link.show, .navbar-dark .navbar-nav .nav-link.active {
+    font-size: 16px;
+  }
+}
+
+.nav-link:hover {
+  cursor: pointer;
+}

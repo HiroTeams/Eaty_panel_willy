@@ -1,0 +1,86 @@
+<div class="container-fluid">
+  <h3>Editer un article</h3>
+  <hr>
+  <form [formGroup]="updateArticleForm" (ngSubmit)="onUpdateArticle()" class="form">
+    <!--todo change the url on build-->
+    <img src="https://api.eaty.fr/public/image/{{articleModel.image}}?type=menuArticle&height=100" alt="category image"
+         *ngIf="articleModel.image"
+    >
+    <div class="form-group">
+      <label for="name">Nom de l'article</label>
+      <input type="text" class="form-control mt-n2" id="name" formControlName="name">
+    </div>
+
+    <div class="form-group">
+      <label for="price">Prix</label>
+      <input type="number" class="form-control mt-n2" id="price" formControlName="price">
+    </div>
+
+    <div class="form-group">
+      <label for="description">Description (optionnel)</label>
+      <textarea class="form-control mt-n2" id="description" rows="2" formControlName="description">
+    </textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="categoryId">Catégorie</label>
+      <select class="form-control mt-n2" id="categoryId" formControlName="categoryId">
+        <option *ngFor="let category of categories" [value]="category.id">
+          {{category.name}}
+        </option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="extras">Suppléments (optionnel)</label>
+
+      <div class="list-group mt-n2" *ngFor="let selectedExtraId of selectedExtrasIds; let i = index">
+        <div class="list-group-item" [class.list-group-item-secondary]="i%2">
+          <div class="container-fluid row text-info">
+            <div class="col-2 container-fluid">
+              {{getExtraById(selectedExtraId).price}}€
+            </div>
+            <div class="col-8 container-fluid">
+              {{getExtraById(selectedExtraId).name}}
+            </div>
+            <div class="col-2 d-flex justify-content-end">
+              <div class="btn remove-btn" (click)="onRemoveExtra(selectedExtraId)"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <select class="form-control" id="extras" formControlName="selectedExtra">
+        <option *ngFor="let extra of extras" [value]="extra.id">
+          {{extra.price}}€ {{extra.name}}
+        </option>
+      </select>
+      <p [innerText]="alreadyExistExtra" *ngIf="alreadyExistExtra" class="text-danger"></p>
+      <button type="button" class="btn btn-outline-info" (click)="onAddExtra()">[ + Ajouter supplément + ]</button>
+    </div>
+
+    <div class="form-group uploadImage">
+      <label for="image">Image (optionnel)</label>
+      <input id="image"
+             type="file"
+             class="form-control mt-n2"
+             accept="image/*"
+             (change)="detectFiles($event)"
+      >
+    </div>
+
+    <div class="form-group">
+      <mat-slide-toggle
+        color="accent"
+        formControlName="isActive">
+        Désactiver ou activer l'article
+      </mat-slide-toggle>
+    </div>
+    <p *ngIf="error" [innerText]="error" class="text-danger"></p>
+    <button class="btn btn-primary container-fluid"
+            [disabled]="updateArticleForm.invalid"
+            type="submit">Editer
+    </button>
+  </form>
+</div>

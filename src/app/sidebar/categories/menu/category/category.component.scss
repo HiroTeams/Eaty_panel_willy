@@ -1,0 +1,58 @@
+hr{
+  border-top: 1px solid white;
+}
+.addClientBtnSpace{
+    margin-bottom: 25px;
+}
+
+.category{
+  margin-top: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #8C4E2A;
+  box-shadow: 5px 5px 5px 0px rgba(0,0,0,0.35);
+  margin-bottom: 25px;
+  height: 50px;
+  border-radius: 5px 5px 5px 5px;
+  .iconSpace{
+    display: flex;
+    align-items: center;
+    .btn{
+      margin-left: 15px;
+      filter: invert(1);
+    }
+    .btn:hover {
+      transform: scale(1.05);
+    }
+    .edit-btn {
+      height: 35px;
+      width: 35px;
+      background-image: url("../../../../../assets/icons/edit.svg");
+      background-size: cover;
+      border: unset;
+    }
+    .remove-btn{
+      height: 35px;
+      width: 35px;
+      background-image: url("../../../../../assets/icons/delete.svg");
+      background-size: cover;
+      border: unset;
+    }
+  }
+}
+.dot {
+  height: 20px;
+  width: 20px;
+
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.red-dot{
+  background-color: red;
+}
+.green-dot{
+  background-color: green;
+}

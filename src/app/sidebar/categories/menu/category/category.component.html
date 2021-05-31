@@ -1,0 +1,16 @@
+<div class="container-fluid">
+  <hr>
+  <div class="d-flex justify-content-end addCategoryBtnSpace">
+    <div class="btn btn-success" (click)="onAddCategory()">+ Ajouter une catégorie</div>
+  </div>
+  <div class="container-fluid text-white category" *ngFor="let category of categories">
+      <h3><u>{{category.name}}</u></h3>
+      <div class="iconSpace">
+        <span class="dot" [ngClass]="category.isActive ? 'green-dot' : 'red-dot'"></span>
+        <div class="btn edit-btn" (click)="onUpdateCategory(category)">
+        </div>
+        <div class="btn remove-btn" (click)="onRemoveCategory(category.id)">
+        </div>
+      </div>
+  </div>
+</div>

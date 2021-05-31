@@ -1,0 +1,28 @@
+<div class="container-fluid">
+  <hr>
+  <div class="d-flex justify-content-end addClientBtnSpace">
+    <div class="btn btn-success" (click)="onAddExtra()">+ Ajouter un supplément</div>
+  </div>
+  <div class="container-fluid text-white title">
+    <h3><u>Suppléments</u></h3>
+  </div>
+  <div class="list-group container-fluid text-white">
+    <div class="list-group-item text-dark" *ngFor="let extra of extras; let i = index"
+         [class.list-group-item-secondary]="i%2">
+      <div class="row">
+        <div class="col-6 row">
+          <div class="col-2">
+            {{extra.price}}€
+          </div>
+          <div class="col-10">
+            {{extra.name}}
+          </div>
+        </div>
+        <div class="col-6 d-flex justify-content-end btnRight align-items-center">
+          <div class="btn edit-btn" (click)="onUpdateExtra(extra)"></div>
+          <div class="btn remove-btn" (click)="onRemoveExtra(extra.id)"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
